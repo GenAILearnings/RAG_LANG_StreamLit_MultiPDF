@@ -1,0 +1,18 @@
+Assignment: Multi-PDF RAG Application using LangChain + Streamlit
+
+This assignment is to strengthen my understanding of document loading, Text Splitting (chunking), embeddings, FAISS, retrieval, and source attribution.
+Chunking - 60-40 Ratio
+
+What we're building?
+A Streamlit application that:
+
+Accepts multiple PDF files in one upload.
+Extracts text from every PDF.
+Splits the documents into smaller chunks.
+Converts chunks into embeddings using OpenAI.
+Stores all embeddings in one FAISS vector database.
+Accepts questions about any uploaded document.
+Retrieves relevant chunks across all PDFs.
+Generates answers grounded in the retrieved information.
+Displays the filename and page number of supporting sources.
+Identifies disagreements between documents when the retrieved evidence reveals them.
